@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard | VBDF 2047</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="admin-shell">
+    <header class="site-header admin-header">
+      <div class="flag-line"></div>
+      <div class="container nav-row">
+        <a href="/" class="brand">
+          <img
+            class="brand-logo"
+            src="https://influential-amethyst-n2z-draft.caffeine.xyz/assets/generated/vbdf-logo-transparent.dim_200x200.png"
+            alt="VBDF 2047 logo"
+          />
+          <span>
+            <strong>VBDF 2047 Admin Dashboard</strong>
+            <small>Restricted Data Management Area</small>
+          </span>
+        </a>
+        <a href="/" class="secondary-btn">Back to Site</a>
+      </div>
+    </header>
+
+    <main class="admin-main container">
+      <section id="loginSection" class="admin-card">
+        <p class="eyebrow">Admin Access</p>
+        <h1>Unlock the dashboard</h1>
+        <p>Use the admin password configured in the backend environment.</p>
+        <form id="adminLoginForm">
+          <label>
+            Password
+            <input
+              type="password"
+              name="password"
+              placeholder="Enter admin password"
+              required
+            />
+          </label>
+          <button type="submit" class="primary-btn wide-btn">Access Dashboard</button>
+          <p id="loginFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section id="dashboardSection" class="admin-layout hidden">
+        <div class="admin-topbar">
+          <div>
+            <p class="eyebrow light">Dashboard</p>
+            <h1>VBDF 2047 submissions overview</h1>
+            <p id="dashboardFeedback" class="form-feedback"></p>
+          </div>
+          <button id="logoutBtn" class="secondary-btn">Logout</button>
+        </div>
+
+        <div class="admin-stats">
+          <article class="admin-stat">
+            <strong id="contactCount">0</strong>
+            <span>Contact Requests</span>
+          </article>
+          <article class="admin-stat">
+            <strong id="newsletterCount">0</strong>
+            <span>Newsletter Subscribers</span>
+          </article>
+        </div>
+
+        <div class="admin-tabs">
+          <button class="tab-btn active" data-tab="contacts" type="button">
+            Contact Requests
+          </button>
+          <button class="tab-btn" data-tab="newsletter" type="button">
+            Newsletter Subscribers
+          </button>
+        </div>
+
+        <section id="contactsPanel" class="admin-panel">
+          <h3>Contact form submissions</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Organization</th>
+                  <th>Subject</th>
+                  <th>Message</th>
+                  <th>Submitted</th>
+                </tr>
+              </thead>
+              <tbody id="contactsTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="newsletterPanel" class="admin-panel hidden">
+          <h3>Newsletter subscribers</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Email</th>
+                  <th>Subscribed</th>
+                </tr>
+              </thead>
+              <tbody id="newsletterTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/admin.js"></script>
+  </body>
+</html>

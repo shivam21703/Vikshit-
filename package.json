@@ -1,0 +1,16 @@
+{
+  "name": "vbdf-2047-clone",
+  "version": "1.0.0",
+  "description": "Frontend + backend clone of the Viksit Bharat Development Forum 2047 website.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "vbdf",
+    "viksit-bharat",
+    "full-stack"
+  ],
+  "license": "MIT"
+}
